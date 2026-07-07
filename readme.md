@@ -1,6 +1,6 @@
-# Landing Page - Distribuidora Ambev
+# Landing Page - Distribuidora 
 
-Este repositório contém o código-fonte de uma landing page simples para a **Distribuidora Ambev**, desenvolvida utilizando **HTML**, **CSS** e **JavaScript** puro.
+Este repositório contém o código-fonte de uma landing page simples para a **Distribuidora **, desenvolvida utilizando **HTML**, **CSS** e **JavaScript** puro.
 
 ---
 
@@ -13,9 +13,9 @@ Este repositório contém o código-fonte de uma landing page simples para a **D
 
 ---
 
-# Landing Page - Distribuidora Ambev
+# Landing Page - 
 
-Este repositório contém o código-fonte de uma landing page simples para a **Distribuidora Ambev**, desenvolvida utilizando **HTML**, **CSS** e **JavaScript** puro.
+Este repositório contém o código-fonte de uma landing page simples para a **Distribuidora **, desenvolvida utilizando **HTML**, **CSS** e **JavaScript** puro.
 
 ---
 
