@@ -1,6 +1,6 @@
 # Landing Page - Distribuidora 
 
-Este repositório contém o código-fonte de uma landing page simples para a **Distribuidora **, desenvolvida utilizando **HTML**, **CSS** e **JavaScript** puro.
+Este repositório contém o código-fonte de uma landing page simples p, desenvolvida utilizando **HTML**, **CSS** e **JavaScript** puro.
 
 ---
 
@@ -13,9 +13,7 @@ Este repositório contém o código-fonte de uma landing page simples para a **D
 
 ---
 
-# Landing Page - 
 
-Este repositório contém o código-fonte de uma landing page simples para a **Distribuidora **, desenvolvida utilizando **HTML**, **CSS** e **JavaScript** puro.
 
 ---
 
